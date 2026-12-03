@@ -2,10 +2,11 @@
 
 An overview of the Electron, Node.js, and Chromium version in each VS Code release.
 
-Last updated: 2026-12-02T00:21:03.957Z
+Last updated: 2026-12-03T00:23:43.395Z
 
 |                               VS Code                               |           Codename           | Release Date | Electron |  Node   |    Chromium    |
 | :-----------------------------------------------------------------: | :--------------------------: | :----------: | :------: | :-----: | :------------: |
+| [1.149.0](https://github.com/microsoft/vscode/releases/tag/1.149.0) |           1.149.0            |  2026-12-01  | 43.8.13  | 24.22.3 | 150.0.7871.250 |
 | [1.148.0](https://github.com/microsoft/vscode/releases/tag/1.148.0) |           1.148.0            |  2026-11-24  | 43.8.10  | 24.22.1 | 150.0.7871.250 |
 | [1.147.0](https://github.com/microsoft/vscode/releases/tag/1.147.0) |           1.147.0            |  2026-11-17  |  43.8.9  | 24.22.1 | 150.0.7871.250 |
 | [1.146.0](https://github.com/microsoft/vscode/releases/tag/1.146.0) |           1.146.0            |  2026-11-10  |  43.8.6  | 24.22.1 | 150.0.7871.250 |
